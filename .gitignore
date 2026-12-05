@@ -1,0 +1,4 @@
+data/raw/*.sas7bdat
+data/clean/respondents.csv
+data/clean/respondent_topics.csv
+sql/02_insert_data.sql
